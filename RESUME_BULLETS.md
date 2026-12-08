@@ -1,6 +1,6 @@
 # AlignLab resume draft
 
-**Stack:** Python, PyTorch, Hugging Face TRL/Transformers/Datasets, Matplotlib, GitHub Actions. **Target roles:** AI Research Intern, AI Engineer. **GitHub URL:** pending public repository creation and user approval.
+**Stack:** Python, PyTorch, Hugging Face TRL/Transformers/Datasets, Matplotlib, GitHub Actions. **Target roles:** AI Research Intern, AI Engineer. **GitHub URL:** https://github.com/kiran797979/alignlab and user approval.
 
 ```latex
 \item Built a controlled CPU experiment comparing TRL SFT, DPO and GRPO on identical tiny-model initial weights, disjoint synthetic arithmetic prompts, and a fixed 50-step budget.
