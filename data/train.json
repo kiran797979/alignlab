@@ -1,0 +1,162 @@
+[
+  {
+    "prompt": "add 0 0 = ",
+    "answer": "0",
+    "chosen": "0",
+    "rejected": "1",
+    "left": 0,
+    "right": 0
+  },
+  {
+    "prompt": "add 0 1 = ",
+    "answer": "1",
+    "chosen": "1",
+    "rejected": "2",
+    "left": 0,
+    "right": 1
+  },
+  {
+    "prompt": "add 0 3 = ",
+    "answer": "3",
+    "chosen": "3",
+    "rejected": "4",
+    "left": 0,
+    "right": 3
+  },
+  {
+    "prompt": "add 0 4 = ",
+    "answer": "4",
+    "chosen": "4",
+    "rejected": "5",
+    "left": 0,
+    "right": 4
+  },
+  {
+    "prompt": "add 1 0 = ",
+    "answer": "1",
+    "chosen": "1",
+    "rejected": "2",
+    "left": 1,
+    "right": 0
+  },
+  {
+    "prompt": "add 1 1 = ",
+    "answer": "2",
+    "chosen": "2",
+    "rejected": "3",
+    "left": 1,
+    "right": 1
+  },
+  {
+    "prompt": "add 1 2 = ",
+    "answer": "3",
+    "chosen": "3",
+    "rejected": "4",
+    "left": 1,
+    "right": 2
+  },
+  {
+    "prompt": "add 1 4 = ",
+    "answer": "5",
+    "chosen": "5",
+    "rejected": "6",
+    "left": 1,
+    "right": 4
+  },
+  {
+    "prompt": "add 2 0 = ",
+    "answer": "2",
+    "chosen": "2",
+    "rejected": "3",
+    "left": 2,
+    "right": 0
+  },
+  {
+    "prompt": "add 2 1 = ",
+    "answer": "3",
+    "chosen": "3",
+    "rejected": "4",
+    "left": 2,
+    "right": 1
+  },
+  {
+    "prompt": "add 2 2 = ",
+    "answer": "4",
+    "chosen": "4",
+    "rejected": "5",
+    "left": 2,
+    "right": 2
+  },
+  {
+    "prompt": "add 2 3 = ",
+    "answer": "5",
+    "chosen": "5",
+    "rejected": "6",
+    "left": 2,
+    "right": 3
+  },
+  {
+    "prompt": "add 3 1 = ",
+    "answer": "4",
+    "chosen": "4",
+    "rejected": "5",
+    "left": 3,
+    "right": 1
+  },
+  {
+    "prompt": "add 3 2 = ",
+    "answer": "5",
+    "chosen": "5",
+    "rejected": "6",
+    "left": 3,
+    "right": 2
+  },
+  {
+    "prompt": "add 3 3 = ",
+    "answer": "6",
+    "chosen": "6",
+    "rejected": "7",
+    "left": 3,
+    "right": 3
+  },
+  {
+    "prompt": "add 3 4 = ",
+    "answer": "7",
+    "chosen": "7",
+    "rejected": "8",
+    "left": 3,
+    "right": 4
+  },
+  {
+    "prompt": "add 4 0 = ",
+    "answer": "4",
+    "chosen": "4",
+    "rejected": "5",
+    "left": 4,
+    "right": 0
+  },
+  {
+    "prompt": "add 4 2 = ",
+    "answer": "6",
+    "chosen": "6",
+    "rejected": "7",
+    "left": 4,
+    "right": 2
+  },
+  {
+    "prompt": "add 4 3 = ",
+    "answer": "7",
+    "chosen": "7",
+    "rejected": "8",
+    "left": 4,
+    "right": 3
+  },
+  {
+    "prompt": "add 4 4 = ",
+    "answer": "8",
+    "chosen": "8",
+    "rejected": "0",
+    "left": 4,
+    "right": 4
+  }
+]

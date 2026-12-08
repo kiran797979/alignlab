@@ -1,0 +1,714 @@
+{
+  "seed": 2027,
+  "steps_per_method": 50,
+  "train_examples": 20,
+  "test_examples": 5,
+  "torch": "2.10.0+cpu",
+  "trl": "1.19.0",
+  "device": "cpu",
+  "initial_evaluation": {
+    "exact_match": 0.0,
+    "answer_nll": 2.856753873825073,
+    "preference_accuracy": 0.2,
+    "generations": [
+      {
+        "prompt": "add 0 2 = ",
+        "expected": "2",
+        "generated": "",
+        "correct": 0,
+        "preference_margin": -0.09074795991182327
+      },
+      {
+        "prompt": "add 1 3 = ",
+        "expected": "4",
+        "generated": "",
+        "correct": 0,
+        "preference_margin": -0.0035338029265403748
+      },
+      {
+        "prompt": "add 2 4 = ",
+        "expected": "6",
+        "generated": "",
+        "correct": 0,
+        "preference_margin": -0.028692711144685745
+      },
+      {
+        "prompt": "add 3 0 = ",
+        "expected": "3",
+        "generated": "",
+        "correct": 0,
+        "preference_margin": 0.21637600660324097
+      },
+      {
+        "prompt": "add 4 1 = ",
+        "expected": "5",
+        "generated": "",
+        "correct": 0,
+        "preference_margin": -0.1627691686153412
+      }
+    ]
+  },
+  "model_config": {
+    "vocab_size": 16,
+    "n_positions": 64,
+    "n_embd": 32,
+    "n_layer": 1,
+    "n_head": 2
+  },
+  "batch_size": 2,
+  "learning_rate": 0.001,
+  "data_sha256": {
+    "train": "1e1e2df1c485079b0c8a30814771f85258ffe16b8b14e944c58fe3d5c29cee0b",
+    "test": "d98e5b39eed2d387198d0188a0d98e43bcf97b0880f1606958276574afcde2a0"
+  },
+  "methods": {
+    "sft": {
+      "train_loss": 2.190146179199219,
+      "training_seconds": 0.7956420000118669,
+      "logged_steps": 50,
+      "reward_trace": [],
+      "evaluation": {
+        "exact_match": 0.2,
+        "answer_nll": 2.622847652435303,
+        "preference_accuracy": 0.2,
+        "generations": [
+          {
+            "prompt": "add 0 2 = ",
+            "expected": "2",
+            "generated": "5",
+            "correct": 0,
+            "preference_margin": -0.107421875
+          },
+          {
+            "prompt": "add 1 3 = ",
+            "expected": "4",
+            "generated": "5",
+            "correct": 0,
+            "preference_margin": -0.0625
+          },
+          {
+            "prompt": "add 2 4 = ",
+            "expected": "6",
+            "generated": "5",
+            "correct": 0,
+            "preference_margin": -0.091796875
+          },
+          {
+            "prompt": "add 3 0 = ",
+            "expected": "3",
+            "generated": "5",
+            "correct": 0,
+            "preference_margin": -0.005859375
+          },
+          {
+            "prompt": "add 4 1 = ",
+            "expected": "5",
+            "generated": "5",
+            "correct": 1,
+            "preference_margin": 0.185546875
+          }
+        ]
+      },
+      "parameters": 15328
+    },
+    "dpo": {
+      "train_loss": 0.6915595197677612,
+      "training_seconds": 0.9096652999869548,
+      "logged_steps": 50,
+      "reward_trace": [],
+      "evaluation": {
+        "exact_match": 0.0,
+        "answer_nll": 2.9064101696014406,
+        "preference_accuracy": 0.4,
+        "generations": [
+          {
+            "prompt": "add 0 2 = ",
+            "expected": "2",
+            "generated": "1 1",
+            "correct": 0,
+            "preference_margin": -0.1826171875
+          },
+          {
+            "prompt": "add 1 3 = ",
+            "expected": "4",
+            "generated": "1 1",
+            "correct": 0,
+            "preference_margin": 0.34814453125
+          },
+          {
+            "prompt": "add 2 4 = ",
+            "expected": "6",
+            "generated": "1 1",
+            "correct": 0,
+            "preference_margin": -0.20751953125
+          },
+          {
+            "prompt": "add 3 0 = ",
+            "expected": "3",
+            "generated": "1 1",
+            "correct": 0,
+            "preference_margin": 0.008544921875
+          },
+          {
+            "prompt": "add 4 1 = ",
+            "expected": "5",
+            "generated": "1 1",
+            "correct": 0,
+            "preference_margin": -0.00390625
+          }
+        ]
+      },
+      "parameters": 15328
+    },
+    "grpo": {
+      "train_loss": -0.021543020904064177,
+      "training_seconds": 1.1830556000059005,
+      "logged_steps": 50,
+      "reward_trace": [
+        {
+          "completion": "6 6 4 5",
+          "expected": "1",
+          "reward": 0.4444444444444444
+        },
+        {
+          "completion": "= 1 3",
+          "expected": "1",
+          "reward": -0.2
+        },
+        {
+          "completion": "6 7 6",
+          "expected": "2",
+          "reward": 0.5555555555555556
+        },
+        {
+          "completion": "",
+          "expected": "2",
+          "reward": -0.2
+        },
+        {
+          "completion": "6 5 4 8",
+          "expected": "5",
+          "reward": 0.8888888888888888
+        },
+        {
+          "completion": "7 9",
+          "expected": "5",
+          "reward": 0.7777777777777778
+        },
+        {
+          "completion": "2 8",
+          "expected": "6",
+          "reward": 0.5555555555555556
+        },
+        {
+          "completion": "4 = 6 =",
+          "expected": "6",
+          "reward": 0.7777777777777778
+        },
+        {
+          "completion": "9 4 8 5",
+          "expected": "4",
+          "reward": 0.4444444444444444
+        },
+        {
+          "completion": "6 1",
+          "expected": "4",
+          "reward": 0.7777777777777778
+        },
+        {
+          "completion": "8 add 8",
+          "expected": "7",
+          "reward": 0.8888888888888888
+        },
+        {
+          "completion": "add 7 7",
+          "expected": "7",
+          "reward": -0.2
+        },
+        {
+          "completion": "7",
+          "expected": "4",
+          "reward": 0.6666666666666667
+        },
+        {
+          "completion": "9 7",
+          "expected": "4",
+          "reward": 0.4444444444444444
+        },
+        {
+          "completion": "2 add",
+          "expected": "3",
+          "reward": 0.8888888888888888
+        },
+        {
+          "completion": "9",
+          "expected": "3",
+          "reward": 0.33333333333333337
+        },
+        {
+          "completion": "add",
+          "expected": "4",
+          "reward": -0.2
+        },
+        {
+          "completion": "4 9 9 add",
+          "expected": "4",
+          "reward": 1.0
+        },
+        {
+          "completion": "4 5 9",
+          "expected": "8",
+          "reward": 0.5555555555555556
+        },
+        {
+          "completion": "1 3 4 add",
+          "expected": "8",
+          "reward": 0.2222222222222222
+        },
+        {
+          "completion": "0 5 1 0",
+          "expected": "3",
+          "reward": 0.6666666666666667
+        },
+        {
+          "completion": "= =",
+          "expected": "3",
+          "reward": -0.2
+        },
+        {
+          "completion": "7 0 6",
+          "expected": "5",
+          "reward": 0.7777777777777778
+        },
+        {
+          "completion": "= 4 =",
+          "expected": "5",
+          "reward": -0.2
+        },
+        {
+          "completion": "1 4 2 6",
+          "expected": "1",
+          "reward": 1.0
+        },
+        {
+          "completion": "5 add =",
+          "expected": "1",
+          "reward": 0.5555555555555556
+        },
+        {
+          "completion": "= 4 6 4",
+          "expected": "3",
+          "reward": -0.2
+        },
+        {
+          "completion": "6 2 1 =",
+          "expected": "3",
+          "reward": 0.6666666666666667
+        },
+        {
+          "completion": "5 2 2 3",
+          "expected": "0",
+          "reward": 0.4444444444444444
+        },
+        {
+          "completion": "6 6",
+          "expected": "0",
+          "reward": 0.33333333333333337
+        },
+        {
+          "completion": "",
+          "expected": "4",
+          "reward": -0.2
+        },
+        {
+          "completion": "",
+          "expected": "4",
+          "reward": -0.2
+        },
+        {
+          "completion": "add 6 9 =",
+          "expected": "5",
+          "reward": -0.2
+        },
+        {
+          "completion": "5 4 2 7",
+          "expected": "5",
+          "reward": 1.0
+        },
+        {
+          "completion": "8 3 4",
+          "expected": "6",
+          "reward": 0.7777777777777778
+        },
+        {
+          "completion": "6 2 4 5",
+          "expected": "6",
+          "reward": 1.0
+        },
+        {
+          "completion": "7 1 2 8",
+          "expected": "7",
+          "reward": 1.0
+        },
+        {
+          "completion": "4 9 2",
+          "expected": "7",
+          "reward": 0.6666666666666667
+        },
+        {
+          "completion": "5 7 6 2",
+          "expected": "2",
+          "reward": 0.6666666666666667
+        },
+        {
+          "completion": "7 0",
+          "expected": "2",
+          "reward": 0.4444444444444444
+        },
+        {
+          "completion": "",
+          "expected": "1",
+          "reward": -0.2
+        },
+        {
+          "completion": "1 7 1 2",
+          "expected": "1",
+          "reward": 1.0
+        },
+        {
+          "completion": "4 5 8",
+          "expected": "7",
+          "reward": 0.6666666666666667
+        },
+        {
+          "completion": "7",
+          "expected": "7",
+          "reward": 1.0
+        },
+        {
+          "completion": "= 6 1",
+          "expected": "4",
+          "reward": -0.2
+        },
+        {
+          "completion": "8 7",
+          "expected": "4",
+          "reward": 0.5555555555555556
+        },
+        {
+          "completion": "9 6 4",
+          "expected": "3",
+          "reward": 0.33333333333333337
+        },
+        {
+          "completion": "5 0 5",
+          "expected": "3",
+          "reward": 0.7777777777777778
+        },
+        {
+          "completion": "4 0 add =",
+          "expected": "3",
+          "reward": 0.8888888888888888
+        },
+        {
+          "completion": "4 2 9",
+          "expected": "3",
+          "reward": 0.8888888888888888
+        },
+        {
+          "completion": "= 8 add 2",
+          "expected": "5",
+          "reward": -0.2
+        },
+        {
+          "completion": "7 1 5 6",
+          "expected": "5",
+          "reward": 0.7777777777777778
+        },
+        {
+          "completion": "2 1",
+          "expected": "5",
+          "reward": 0.6666666666666667
+        },
+        {
+          "completion": "1 add add",
+          "expected": "5",
+          "reward": 0.5555555555555556
+        },
+        {
+          "completion": "3 4 8 6",
+          "expected": "4",
+          "reward": 0.8888888888888888
+        },
+        {
+          "completion": "3 0 7 7",
+          "expected": "4",
+          "reward": 0.8888888888888888
+        },
+        {
+          "completion": "5 1 7 add",
+          "expected": "0",
+          "reward": 0.4444444444444444
+        },
+        {
+          "completion": "8 8 2",
+          "expected": "0",
+          "reward": 0.11111111111111116
+        },
+        {
+          "completion": "0",
+          "expected": "8",
+          "reward": 0.11111111111111116
+        },
+        {
+          "completion": "1 add 9",
+          "expected": "8",
+          "reward": 0.2222222222222222
+        },
+        {
+          "completion": "1 8 7 5",
+          "expected": "6",
+          "reward": 0.4444444444444444
+        },
+        {
+          "completion": "9 1",
+          "expected": "6",
+          "reward": 0.6666666666666667
+        },
+        {
+          "completion": "add 1 add",
+          "expected": "4",
+          "reward": -0.2
+        },
+        {
+          "completion": "7 8 3",
+          "expected": "4",
+          "reward": 0.6666666666666667
+        },
+        {
+          "completion": "0 5 5",
+          "expected": "4",
+          "reward": 0.5555555555555556
+        },
+        {
+          "completion": "9",
+          "expected": "4",
+          "reward": 0.4444444444444444
+        },
+        {
+          "completion": "8 1 9",
+          "expected": "6",
+          "reward": 0.7777777777777778
+        },
+        {
+          "completion": "7 3 8 8",
+          "expected": "6",
+          "reward": 0.8888888888888888
+        },
+        {
+          "completion": "2 8 8",
+          "expected": "2",
+          "reward": 1.0
+        },
+        {
+          "completion": "5 5 8 4",
+          "expected": "2",
+          "reward": 0.6666666666666667
+        },
+        {
+          "completion": "0 7 = 2",
+          "expected": "2",
+          "reward": 0.7777777777777778
+        },
+        {
+          "completion": "5 8 8 add",
+          "expected": "2",
+          "reward": 0.6666666666666667
+        },
+        {
+          "completion": "0",
+          "expected": "7",
+          "reward": 0.2222222222222222
+        },
+        {
+          "completion": "5 0 2 5",
+          "expected": "7",
+          "reward": 0.7777777777777778
+        },
+        {
+          "completion": "7 9 add",
+          "expected": "1",
+          "reward": 0.33333333333333337
+        },
+        {
+          "completion": "7 4 7 6",
+          "expected": "1",
+          "reward": 0.33333333333333337
+        },
+        {
+          "completion": "0 2 add",
+          "expected": "5",
+          "reward": 0.4444444444444444
+        },
+        {
+          "completion": "5 3 6 9",
+          "expected": "5",
+          "reward": 1.0
+        },
+        {
+          "completion": "5 1",
+          "expected": "3",
+          "reward": 0.7777777777777778
+        },
+        {
+          "completion": "2 5 7",
+          "expected": "3",
+          "reward": 0.8888888888888888
+        },
+        {
+          "completion": "4 7 9",
+          "expected": "1",
+          "reward": 0.6666666666666667
+        },
+        {
+          "completion": "5 0 1 4",
+          "expected": "1",
+          "reward": 0.5555555555555556
+        },
+        {
+          "completion": "6 8 1 4",
+          "expected": "3",
+          "reward": 0.6666666666666667
+        },
+        {
+          "completion": "7 6 =",
+          "expected": "3",
+          "reward": 0.5555555555555556
+        },
+        {
+          "completion": "6",
+          "expected": "4",
+          "reward": 0.7777777777777778
+        },
+        {
+          "completion": "0",
+          "expected": "4",
+          "reward": 0.5555555555555556
+        },
+        {
+          "completion": "7 0 4 9",
+          "expected": "8",
+          "reward": 0.8888888888888888
+        },
+        {
+          "completion": "1",
+          "expected": "8",
+          "reward": 0.2222222222222222
+        },
+        {
+          "completion": "7 2 4 0",
+          "expected": "5",
+          "reward": 0.7777777777777778
+        },
+        {
+          "completion": "add 7 4 5",
+          "expected": "5",
+          "reward": -0.2
+        },
+        {
+          "completion": "2 4 4 5",
+          "expected": "4",
+          "reward": 0.7777777777777778
+        },
+        {
+          "completion": "6 add = add",
+          "expected": "4",
+          "reward": 0.7777777777777778
+        },
+        {
+          "completion": "8 5",
+          "expected": "6",
+          "reward": 0.7777777777777778
+        },
+        {
+          "completion": "3 2 6",
+          "expected": "6",
+          "reward": 0.6666666666666667
+        },
+        {
+          "completion": "4 7 =",
+          "expected": "5",
+          "reward": 0.8888888888888888
+        },
+        {
+          "completion": "= 8 2 3",
+          "expected": "5",
+          "reward": -0.2
+        },
+        {
+          "completion": "1 4 6",
+          "expected": "4",
+          "reward": 0.6666666666666667
+        },
+        {
+          "completion": "2 6 8 =",
+          "expected": "4",
+          "reward": 0.7777777777777778
+        },
+        {
+          "completion": "5 = 2 9",
+          "expected": "7",
+          "reward": 0.7777777777777778
+        },
+        {
+          "completion": "6 3 8",
+          "expected": "7",
+          "reward": 0.8888888888888888
+        }
+      ],
+      "evaluation": {
+        "exact_match": 0.2,
+        "answer_nll": 2.575247383117676,
+        "preference_accuracy": 0.4,
+        "generations": [
+          {
+            "prompt": "add 0 2 = ",
+            "expected": "2",
+            "generated": "6 6",
+            "correct": 0,
+            "preference_margin": 0.419921875
+          },
+          {
+            "prompt": "add 1 3 = ",
+            "expected": "4",
+            "generated": "6 6",
+            "correct": 0,
+            "preference_margin": -0.236328125
+          },
+          {
+            "prompt": "add 2 4 = ",
+            "expected": "6",
+            "generated": "6 6",
+            "correct": 1,
+            "preference_margin": 0.08984375
+          },
+          {
+            "prompt": "add 3 0 = ",
+            "expected": "3",
+            "generated": "6 6",
+            "correct": 0,
+            "preference_margin": -0.2470703125
+          },
+          {
+            "prompt": "add 4 1 = ",
+            "expected": "5",
+            "generated": "6 6",
+            "correct": 0,
+            "preference_margin": -0.052734375
+          }
+        ]
+      },
+      "parameters": 15328
+    }
+  }
+}

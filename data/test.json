@@ -1,0 +1,42 @@
+[
+  {
+    "prompt": "add 0 2 = ",
+    "answer": "2",
+    "chosen": "2",
+    "rejected": "3",
+    "left": 0,
+    "right": 2
+  },
+  {
+    "prompt": "add 1 3 = ",
+    "answer": "4",
+    "chosen": "4",
+    "rejected": "5",
+    "left": 1,
+    "right": 3
+  },
+  {
+    "prompt": "add 2 4 = ",
+    "answer": "6",
+    "chosen": "6",
+    "rejected": "7",
+    "left": 2,
+    "right": 4
+  },
+  {
+    "prompt": "add 3 0 = ",
+    "answer": "3",
+    "chosen": "3",
+    "rejected": "4",
+    "left": 3,
+    "right": 0
+  },
+  {
+    "prompt": "add 4 1 = ",
+    "answer": "5",
+    "chosen": "5",
+    "rejected": "6",
+    "left": 4,
+    "right": 1
+  }
+]
